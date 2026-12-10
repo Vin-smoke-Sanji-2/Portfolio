@@ -189,17 +189,24 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 350px;
+    height: 350px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #ffffff;
+    margin-left: 8rem;
 }
 
 .home-image img {
-    width: 350px;
-    height: 350px;
+    width: 345px;
+    height: 345px;
     object-fit: cover;
     border-radius: 50%;
-    box-shadow: -10px -12px 50px rgba(229, 9, 32, 0.25);
+    border: 1px solid #E50920;
+    box-shadow: -100px 0 100px rgba(229, 9, 32, 0.25);
 }
 
-/* ================= Mobile Responsive ================= */
+/* ================= 4. Mobile Responsive ================= */
 
 @media (max-width: 767px) {
 
@@ -232,7 +239,9 @@ body{
     }
 
     .home-image {
-        margin-top: 45px;
+        height: 265px;
+        width: 265px;
+        margin: 40px auto 0;
     }
 
     .home-image img {
@@ -241,9 +250,9 @@ body{
     }
 }
 
-/* ================= Tablet Responsive ================= */
+/* ================= 5. Tablet Responsive ================= */
 
-@media (min-width: 768px) and (max-width: 991px) {
+@media (min-width: 768px) and (max-width: 1100px) {
 
     .home {
         min-height: auto;
@@ -273,11 +282,23 @@ body{
     }
 
     .home-image {
-        margin-top: 40px;
+        height: 310px;
+        width: 310px;
+        margin: 40px auto 0;
     }
 
     .home-image img {
-        width: 300px;
-        height: 300px;
+        width: 305px;
+        height: 305px;
     }
+}
+
+/* ================= 6. Desktop Responsive ================= */
+
+@media (min-width: 1101px) {
+
+    .home-image {
+        margin-left: 8rem;
+    }
+
 }
