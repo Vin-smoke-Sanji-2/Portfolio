@@ -1,29 +1,31 @@
-@import url('https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Google+Sans+Flex&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Jim+Nightshade&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Staatliches&family=Tangerine:wght@400;700&display=swap');
 
-/* ================= 1. Global Styles ==================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-*{
+
+/* ================= 1. Global Styles ================= */
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     background: #050505;
     color: #ffffff;
-    font-family: "Poppins",sans-serif;
+    font-family: "Poppins", sans-serif;
 }
 
-/* ================ 2. Navbar ==============*/
 
-.navbar{
+/* ================= 2. Navbar ================= */
+
+.navbar {
     background-color: #090909;
     padding: 20px 0;
     border-bottom: 1px solid #222222;
 }
 
-/* Logo */
-.navbar-brand{
+.navbar-brand {
     color: #ffffff;
     font-size: 24px;
     font-weight: 700;
@@ -35,21 +37,20 @@ body{
     border: 1px solid #E50920;
 }
 
-.navbar-brand:hover{
+.navbar-brand:hover {
     color: #ffffff;
     box-shadow: 0 1px 15px #ffffff;
 }
 
-.navbar-brand span{
+.navbar-brand span {
     color: #E50920;
 }
 
-/* Navigation Link */
-.navbar-nav{
+.navbar-nav {
     gap: 15px;
 }
 
-.nav-link{
+.nav-link {
     color: #aaaaaa;
     font-size: 14px;
     font-weight: 500;
@@ -58,12 +59,11 @@ body{
 
 .nav-link:hover,
 .nav-link.active,
-.nav-link:focus{
+.nav-link:focus {
     color: #E50920;
 }
 
-/* Contact Button */
-.contact-btn{
+.contact-btn {
     border: 1px solid #E50920;
     color: #E50920;
     padding: 9px 22px !important;
@@ -71,25 +71,25 @@ body{
     transition: 0.3s ease;
 }
 
-.navbar-nav .contact-btn:hover{
+.navbar-nav .contact-btn:hover {
     background-color: #E50920;
     color: #ffffff;
     box-shadow: 0 1px 15px #ffffff;
 }
 
-/* Navbar Toggler */
 .navbar-toggler {
     border: 1px solid #E50920;
     padding: 8px;
 }
 
-.toggler-line{
+.toggler-line {
     display: block;
     width: 24px;
     height: 2px;
     background-color: #E50920;
     margin: 5px 0;
 }
+
 
 /* ================= 3. Home Section ================= */
 
@@ -115,6 +115,7 @@ body{
 }
 
 /* Home Content */
+
 .home-content {
     padding-right: 30px;
 }
@@ -143,6 +144,7 @@ body{
 }
 
 /* Home Buttons */
+
 .home-buttons {
     display: flex;
     gap: 15px;
@@ -159,6 +161,7 @@ body{
 }
 
 /* Primary Button */
+
 .btn-primary {
     background-color: #E50920;
     color: #ffffff;
@@ -173,6 +176,7 @@ body{
 }
 
 /* Outline Button */
+
 .btn-outline {
     background-color: transparent;
     color: #E50920;
@@ -185,6 +189,7 @@ body{
 }
 
 /* Home Image */
+
 .home-image {
     display: flex;
     justify-content: center;
@@ -194,7 +199,7 @@ body{
     background-color: #ffffff;
     border-radius: 50%;
     box-shadow: 0 0 20px #ffffff;
-    margin-left: 8rem;
+    margin: 0 auto;
 }
 
 .home-image img {
@@ -206,18 +211,223 @@ body{
     box-shadow: -100px 0 100px rgba(229, 9, 32, 0.25);
 }
 
-/* ================= 4. Mobile Responsive ================= */
+
+/* ================= 4. About Section ================= */
+
+.about {
+    background:
+        radial-gradient(
+            ellipse at 85% 50%,
+            rgba(180, 0, 30, 0.28) 0%,
+            rgba(100, 0, 15, 0.16) 30%,
+            transparent 65%
+        ),
+        linear-gradient(
+            90deg,
+            #030303 0%,
+            #080303 55%,
+            #100205 100%
+        );
+
+    padding: 100px 0;
+}
+
+/* About Content */
+
+.about-content {
+    max-width: 100%;
+    margin: 0;
+    text-align: left;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.about-content h2 span {
+    color: #E50920;
+}
+
+.about-content h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #aaaaaa;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 15px;
+    color: #cccccc;
+    line-height: 1.8;
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+/* Download CV Button */
+
+.about-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 25px;
+    background-color: #E50920;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.about-btn:hover {
+    background-color: #c4071a;
+    color: #ffffff;
+    box-shadow: 0 0 20px #ffffff;
+}
+
+/* About Profile Image */
+
+.about-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 385px;
+    height: 460px;
+    background-color: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0 auto;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+
+/* ================= 5. Tablet Responsive ================= */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+    /* Home */
+
+    .home {
+        min-height: auto;
+        padding: 70px 0 50px;
+    }
+
+    .home .row {
+        flex-direction: column-reverse;
+    }
+
+    .home .row > [class*="col-"] {
+        width: 100%;
+    }
+
+    .home-content {
+        padding-right: 0;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .home-content h1 {
+        font-size: 40px;
+    }
+
+    .home-content h2 {
+        font-size: 24px;
+    }
+
+    .home-content p {
+        max-width: 600px;
+        margin: 0 auto 30px;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .home-image {
+        width: 310px;
+        height: 310px;
+        margin: 0 auto;
+    }
+
+    .home-image img {
+        width: 305px;
+        height: 305px;
+    }
+
+
+    /* About */
+
+    .about {
+        padding: 80px 0;
+    }
+
+    .about .row {
+        flex-direction: column;
+    }
+
+    .about .row > [class*="col-"] {
+        width: 100%;
+    }
+
+    .about-image {
+        width: 280px;
+        height: 340px;
+        margin: 0 auto 40px;
+    }
+
+    .about-content {
+        max-width: 700px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .about-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+/* ================= 6. Mobile Responsive ================= */
 
 @media (max-width: 767px) {
+
+    /* Home */
 
     .home {
         min-height: auto;
         padding: 60px 0 40px;
     }
 
+    .home .row {
+        flex-direction: column-reverse;
+    }
+
+    .home .row > [class*="col-"] {
+        width: 100%;
+    }
+
     .home-content {
         padding-right: 0;
         text-align: center;
+        margin-top: 35px;
     }
 
     .home-content h1 {
@@ -239,61 +449,59 @@ body{
     }
 
     .home-image {
-        height: 265px;
         width: 265px;
-        margin: 40px auto 0;
+        height: 265px;
+        margin: 0 auto;
     }
 
     .home-image img {
         width: 260px;
         height: 260px;
     }
-}
 
-/* ================= 5. Tablet Responsive ================= */
 
-@media (min-width: 768px) and (max-width: 1100px) {
+    /* About */
 
-    .home {
-        min-height: auto;
-        padding: 70px 0 50px;
+    .about {
+        padding: 60px 0;
     }
 
-    .home-content {
-        padding-right: 0;
+    .about .row {
+        flex-direction: column;
+    }
+
+    .about .row > [class*="col-"] {
+        width: 100%;
+    }
+
+    .about-image {
+        width: 230px;
+        height: 280px;
+        margin: 0 auto 35px;
+    }
+
+    .about-content {
         text-align: center;
     }
 
-    .home-content h1 {
-        font-size: 40px;
+    .about-content h2 {
+        font-size: 30px;
     }
 
-    .home-content h2 {
-        font-size: 24px;
+    .about-content h3 {
+        font-size: 20px;
     }
 
-    .home-content p {
-        max-width: 600px;
-        margin: 0 auto 30px;
+    .about-content p {
+        font-size: 14px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
-    .home-buttons {
-        justify-content: center;
-    }
-
-    .home-image {
-        height: 310px;
-        width: 310px;
-        margin: 40px auto 0;
-    }
-
-    .home-image img {
-        width: 305px;
-        height: 305px;
-    }
 }
 
-/* ================= 6. Desktop Responsive ================= */
+
+/* ================= 7. Desktop Responsive ================= */
 
 @media (min-width: 1101px) {
 
