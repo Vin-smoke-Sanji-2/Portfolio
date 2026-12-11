@@ -125,6 +125,7 @@ body {
 /* ================= 3. Home Section ================= */
 
 .home {
+    scroll-margin-top: 400px;
     background:
         radial-gradient(
             ellipse at 85% 50%,
